@@ -1,0 +1,8 @@
+category,n_vars,mean_pct_nan,n_ragged_edge,max_ragged_edge
+"Activity, Housing & Surveys",30,2.509333333333333,2,1
+Balance Sheet & Other,21,0.6890476190476191,2,1
+Labor Market,20,0.0605,2,1
+Interest Rates & Spreads,17,0.014117647058823528,0,0
+Prices & Inflation,16,0.0375,0,0
+Money & Credit,13,0.04615384615384615,4,1
+Financial & FX,9,2.8800000000000003,1,1
